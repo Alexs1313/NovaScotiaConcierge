@@ -38,7 +38,7 @@ export const EVENTS: ResortEvent[] = [
     guestInfo: 'Ticketed seating',
     dressMood: 'Smart casual',
     about:
-      'An evening of live stage performance inside one of Casino Nova Scotia Halifax’s main entertainment spaces. The atmosphere is built for guests who enjoy music, theatre-style seating, warm lighting, and a polished night out.',
+      'An evening of live stage performance inside one of Halifax’s main entertainment spaces. The atmosphere is built for guests who enjoy music, theatre-style seating, warm lighting, and a polished night out.',
     usefulNote:
       'Arrive early to find your seat and enjoy the venue atmosphere before the show begins.',
   },
@@ -133,7 +133,7 @@ export const EVENTS: ResortEvent[] = [
     date: 'Sunday, June 7',
     dayOfWeek: 'Sunday',
     dayNumber: 7,
-    location: 'Casino Nova Scotia Sydney',
+    location: 'Nova Scotia Sydney',
     type: 'Golf Experience',
     guestInfo: 'Time slot required',
     dressMood: 'Comfortable casual',
@@ -155,7 +155,7 @@ export const EVENTS: ResortEvent[] = [
     guestInfo: 'Guided preview',
     dressMood: 'Smart casual',
     about:
-      'A showcase of how Casino Nova Scotia Halifax can support larger private gatherings, including gala-style layouts, stage setups, lighting, sound, catering, and elegant event arrangements.',
+      'A showcase of how Halifax can support larger private gatherings, including gala-style layouts, stage setups, lighting, sound, catering, and elegant event arrangements.',
     usefulNote:
       'Useful for guests interested in future celebrations, corporate events, or private venue planning.',
   },
@@ -184,7 +184,7 @@ export const EVENTS: ResortEvent[] = [
     date: 'Friday, June 5',
     dayOfWeek: 'Friday',
     dayNumber: 5,
-    location: 'Casino Nova Scotia Halifax',
+    location: 'Nova Scotia Halifax',
     type: 'Guest Orientation',
     guestInfo: 'Open group',
     dressMood: 'Casual',
@@ -200,7 +200,7 @@ export const EVENTS: ResortEvent[] = [
     date: 'Saturday, June 6',
     dayOfWeek: 'Saturday',
     dayNumber: 6,
-    location: 'Casino Nova Scotia Sydney',
+    location: 'Nova Scotia Sydney',
     type: 'Guest Orientation',
     guestInfo: 'Open group',
     dressMood: 'Casual',

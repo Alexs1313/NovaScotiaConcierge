@@ -26,7 +26,7 @@ export function GuestPassCard({code, onExpand, compact}: Props) {
           <View style={styles.novaScotiaConciergeHeaderRow}>
             <View style={styles.novaScotiaConciergeHeaderText}>
               <Text style={styles.novaScotiaConciergeAccessLabel}>Guest Access</Text>
-              <Text style={styles.novaScotiaConciergeCasinoName}>Nova Scotia Casino</Text>
+              <Text style={styles.novaScotiaConciergeVenueName}>Nova Scotia Concierge</Text>
               <Text style={styles.novaScotiaConciergeConciergeLabel}>Concierge</Text>
             </View>
             <Image
@@ -98,7 +98,7 @@ const styles = StyleSheet.create({
     letterSpacing: 2,
     textTransform: 'uppercase',
   },
-  novaScotiaConciergeCasinoName: {
+  novaScotiaConciergeVenueName: {
     color: colors.cream,
     fontSize: 17,
     fontWeight: '700',

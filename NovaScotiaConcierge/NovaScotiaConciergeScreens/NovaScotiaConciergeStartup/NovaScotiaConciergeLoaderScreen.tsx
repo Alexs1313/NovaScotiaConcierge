@@ -52,9 +52,8 @@ export function LoaderScreen({onComplete}: Props) {
             resizeMode="contain"
           />
           <Text style={styles.novaScotiaConciergeTitle}>
-            Nova Scotia Casino
+            Nova Scotia Concierge
           </Text>
-          <Text style={styles.novaScotiaConciergeBrandSubtitle}>CONCIERGE</Text>
         </View>
 
         <View
@@ -65,9 +64,6 @@ export function LoaderScreen({onComplete}: Props) {
           <View style={styles.novaScotiaConciergeTrack}>
             <Animated.View style={[styles.novaScotiaConciergeFill, {width}]} />
           </View>
-          <Text style={styles.novaScotiaConciergeStatus}>
-            Preparing your concierge access...
-          </Text>
         </View>
       </View>
     </ImageBackground>
@@ -93,6 +89,7 @@ const styles = StyleSheet.create({
     width: 194,
     height: 180,
     marginBottom: 4,
+    borderRadius: 52,
   },
   novaScotiaConciergeTitle: {
     color: colors.cream,

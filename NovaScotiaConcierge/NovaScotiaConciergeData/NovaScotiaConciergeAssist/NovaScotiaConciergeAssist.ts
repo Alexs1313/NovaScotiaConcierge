@@ -34,12 +34,6 @@ export const FAQ_ITEMS: FaqItem[] = [
     answer:
       'Open Assist and choose My Bookings to view your prepared service requests.',
   },
-  {
-    id: 'gaming-app',
-    question: 'Is this app a real money gaming app?',
-    answer:
-      'No. This app is designed as a guest access, concierge service, event planning, and dining order hub.',
-  },
 ];
 
 export const GUEST_TIPS: string[] = [
@@ -55,7 +49,7 @@ export const GUEST_TIPS: string[] = [
 ];
 
 export const RESORT_INFO_INTRO =
-  'Nova Scotia Concierge Casino helps guests organize access, services, events, dining requests, and useful resort information during their visit.';
+  'Nova Scotia Concierge helps guests organize access, services, events, dining requests, and useful resort information during their visit.';
 
 export const RESORT_INFO_SECTIONS: ResortInfoSection[] = [
   {
@@ -86,4 +80,4 @@ export const RESORT_INFO_SECTIONS: ResortInfoSection[] = [
 ];
 
 export const APP_ABOUT_TEXT =
-  'Nova Scotia Concierge Casino is a guest information and planning app for pass access, concierge service booking, resort events, dining menu orders, guest tips, and visit organization.';
+  'Nova Scotia Concierge is a guest information and planning app for pass access, concierge service booking, resort events, dining menu orders, guest tips, and visit organization.';

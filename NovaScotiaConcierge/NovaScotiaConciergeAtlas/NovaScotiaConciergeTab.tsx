@@ -18,6 +18,7 @@ const TAB_BAR_STYLE = {
   backgroundColor: colors.tabBar,
   borderTopColor: colors.border,
   borderTopWidth: 1,
+  borderColor: colors.border,
   height: 72,
   paddingTop: 8,
   paddingBottom: 10,
@@ -73,7 +74,8 @@ export function MainTabs() {
           name="Services"
           component={ServicesStack}
           options={({route: stackState}) => ({
-            tabBarStyle: getTabBarStyle('Services', stackState) ?? TAB_BAR_STYLE,
+            tabBarStyle:
+              getTabBarStyle('Services', stackState) ?? TAB_BAR_STYLE,
             tabBarIcon: ({focused}) => (
               <TabIcon name="Services" focused={focused} />
             ),
