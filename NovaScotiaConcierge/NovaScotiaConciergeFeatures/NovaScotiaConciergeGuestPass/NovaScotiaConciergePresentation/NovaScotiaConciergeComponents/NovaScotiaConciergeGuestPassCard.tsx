@@ -26,7 +26,7 @@ export function GuestPassCard({code, onExpand, compact}: Props) {
           <View style={styles.novaScotiaConciergeHeaderRow}>
             <View style={styles.novaScotiaConciergeHeaderText}>
               <Text style={styles.novaScotiaConciergeAccessLabel}>Guest Access</Text>
-              <Text style={styles.novaScotiaConciergeVenueName}>Nova Scotia Concierge</Text>
+              <Text style={styles.novaScotiaConciergeVenueName}>Nova Scotia Guest Explorer</Text>
               <Text style={styles.novaScotiaConciergeConciergeLabel}>Concierge</Text>
             </View>
             <Image

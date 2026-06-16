@@ -1,4 +1,4 @@
-package com.novascotiaconcierge
+package com.novascotia.guest.explorer
 
 import android.app.Application
 import com.facebook.react.PackageList

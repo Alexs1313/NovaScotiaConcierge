@@ -1,4 +1,4 @@
-package com.novascotiaconcierge
+package com.novascotia.guest.explorer
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

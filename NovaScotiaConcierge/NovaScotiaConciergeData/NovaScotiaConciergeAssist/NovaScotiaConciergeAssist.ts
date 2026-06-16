@@ -49,7 +49,7 @@ export const GUEST_TIPS: string[] = [
 ];
 
 export const RESORT_INFO_INTRO =
-  'Nova Scotia Concierge helps guests organize access, services, events, dining requests, and useful resort information during their visit.';
+  'Nova Scotia Guest Explorer helps guests organize access, services, events, dining requests, and useful resort information during their visit.';
 
 export const RESORT_INFO_SECTIONS: ResortInfoSection[] = [
   {
@@ -80,4 +80,4 @@ export const RESORT_INFO_SECTIONS: ResortInfoSection[] = [
 ];
 
 export const APP_ABOUT_TEXT =
-  'Nova Scotia Concierge is a guest information and planning app for pass access, concierge service booking, resort events, dining menu orders, guest tips, and visit organization.';
+  'Nova Scotia Guest Explorer is a guest information and planning app for pass access, concierge service booking, resort events, dining menu orders, guest tips, and visit organization.';

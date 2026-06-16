@@ -23,7 +23,7 @@ export function AppInfoScreen({navigation}: Props) {
               resizeMode="contain"
             />
             <Text style={styles.novaScotiaConciergeAppName}>
-              {'Nova Scotia Concierge'}
+              {'Nova Scotia Guest Explorer'}
             </Text>
             <Text style={styles.novaScotiaConciergeVersion}>
               Guest Planning App

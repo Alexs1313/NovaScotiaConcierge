@@ -1,10 +1,10 @@
 workflows:
   ios-workflow:
-    name: 'Nova Scotia Concierge'
+    name: 'Nova Scotia Guest Explorer'
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: Nova Scotia Concierge
+      app_store_connect: Nova Scotia Guest Explorer
     environment:
       xcode: '26.0'
       ios_signing:

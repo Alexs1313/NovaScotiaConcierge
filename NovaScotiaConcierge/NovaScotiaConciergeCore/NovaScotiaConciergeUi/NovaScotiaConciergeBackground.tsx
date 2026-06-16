@@ -6,6 +6,7 @@ import {
   View,
   type ImageSourcePropType,
 } from 'react-native';
+import LinearGradient from 'react-native-linear-gradient';
 
 type Props = {
   source: ImageSourcePropType;
@@ -25,14 +26,11 @@ export function Background({children, scrollable = true}: Props) {
   );
 
   return (
-    <View style={styles.novaScotiaConciergeRoot}>
-      <ImageBackground
-        source={require('../../NovaScotiaConciergeAssets/NovaScotiaConciergeSceneBackdrop.png')}
-        style={styles.novaScotiaConciergeImage}
-        resizeMode="cover">
-        {content}
-      </ImageBackground>
-    </View>
+    <LinearGradient
+      colors={['rgba(4, 8, 18, 1)', 'rgba(4, 8, 18, 1)']}
+      style={styles.novaScotiaConciergeRoot}>
+      {content}
+    </LinearGradient>
   );
 }
 

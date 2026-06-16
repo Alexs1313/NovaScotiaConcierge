@@ -49,7 +49,7 @@ const MENU_ITEMS = [
   {
     icon: 'ℹ️',
     title: 'App Info',
-    description: 'About Nova Scotia Concierge.',
+    description: 'About Nova Scotia Guest Explorer.',
     screen: 'AppInfo' as const,
   },
 ];

@@ -52,7 +52,7 @@ export function LoaderScreen({onComplete}: Props) {
             resizeMode="contain"
           />
           <Text style={styles.novaScotiaConciergeTitle}>
-            Nova Scotia Concierge
+            Nova Scotia Guest Explorer
           </Text>
         </View>
 
