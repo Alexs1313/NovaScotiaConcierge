@@ -1,12 +1,12 @@
 import React from 'react';
 import {StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {Background} from '../../components/shared/Background';
-import {DiningMenuCard} from '../../components/dining-menu/DiningMenuCard';
-import {OrderSummaryBar} from '../../components/shared/OrderSummaryBar';
-import {useDiningCart} from '../../hooks/useDiningCart';
-import {DINING_MENU} from '../../content/diningMenu';
-import {colors} from '../../constants/theme';
+import {Background} from '../components/shared/Background';
+import {DiningMenuCard} from '../components/diningMenu/DiningMenuCard';
+import {OrderSummaryBar} from '../components/shared/OrderSummaryBar';
+import {useDiningCart} from '../hooks/useDiningCart';
+import {DINING_MENU} from '../content/diningMenu';
+import {colors} from '../constants/theme';
 
 type DiningMenuScreenProps = {
   onOpenReview: () => void;

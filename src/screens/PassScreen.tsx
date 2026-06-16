@@ -8,12 +8,12 @@ import {
   View,
 } from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {GuestPassCard} from '../../components/member-pass/GuestPassCard';
-import {useGuestPassCode} from '../../hooks/useGuestPassCode';
-import {useAdaptive} from '../../hooks/useAdaptive';
+import {GuestPassCard} from '../components/memberPass/GuestPassCard';
+import {useGuestPassCode} from '../hooks/useGuestPassCode';
+import {useAdaptive} from '../hooks/useAdaptive';
 import {FullPassScreen} from './FullPassScreen';
-import {colors} from '../../constants/theme';
-import {Background} from '../../components/shared/Background';
+import {colors} from '../constants/theme';
+import {Background} from '../components/shared/Background';
 
 const NOTE_LINES = [
   'Keep the screen brightness high.',
@@ -100,6 +100,7 @@ const styles = StyleSheet.create({
   passScrollContent: {
     flexGrow: 1,
   },
+
   passHeader: {
     borderBottomWidth: 1,
     borderBottomColor: colors.border,
@@ -156,6 +157,7 @@ const styles = StyleSheet.create({
     paddingBottom: 27,
     gap: 10,
   },
+
   passNotesTitle: {
     color: colors.cream,
     fontSize: 16,
@@ -175,6 +177,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.gold,
     marginTop: 6,
   },
+
   passNoteText: {
     flex: 1,
     color: colors.textMuted,

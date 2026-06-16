@@ -1,10 +1,12 @@
 import React from 'react';
 import {StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {Background} from '../../components/shared/Background';
-import {AssistMenuCard} from '../../components/visit-help/AssistMenuCard';
-import type {AssistRouteName} from '../../navigation/types';
-import {colors} from '../../constants/theme';
+import {Background} from '../components/shared/Background';
+import {AssistMenuCard} from '../components/visitHelp/AssistMenuCard';
+
+import type {AssistRouteName} from '../navigation/types';
+
+import {colors} from '../constants/theme';
 
 type AssistScreenProps = {
   onOpenRoute: (route: AssistRouteName) => void;
@@ -95,6 +97,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     gap: 6,
   },
+
   AssistCorniceFiligree: {
     color: colors.cream,
     fontSize: 26,

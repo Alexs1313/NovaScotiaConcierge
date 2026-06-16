@@ -1,20 +1,20 @@
 import React, {useEffect, useState} from 'react';
 import {ScrollView, StyleSheet, Text, View} from 'react-native';
-import {localData} from '../../storage/localData';
-import {DiningOrderCard} from '../../components/dining-menu/DiningOrderCard';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import type {DiningOrder} from '../../types';
-import {colors} from '../../constants/theme';
+import {localData} from '../storage/localData';
+import {DiningOrderCard} from '../components/diningMenu/DiningOrderCard';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import type {DiningOrder} from '../types';
+import {colors} from '../constants/theme';
 
 type DiningOrdersScreenProps = {
   onBack: () => void;
 };
 
 export function DiningOrdersScreen({onBack}: DiningOrdersScreenProps) {
-  const [orders, setOrders] = useState<DiningOrder[]>([]);
+  const [diningOrders, setDiningOrders] = useState<DiningOrder[]>([]);
 
   useEffect(() => {
-    localData.getDiningOrders().then(setOrders);
+    localData.getDiningOrders().then(setDiningOrders);
   }, []);
 
   return (
@@ -23,12 +23,16 @@ export function DiningOrdersScreen({onBack}: DiningOrdersScreenProps) {
         contentContainerStyle={styles.DiningOrdersListTapestry}
         showsVerticalScrollIndicator={false}>
         <ScreenHeader title="Dining Orders" onBack={onBack} />
-        {orders.length === 0 ? (
-          <Text style={styles.DiningOrdersEmptyVellum}>No dining orders yet.</Text>
+        {diningOrders.length === 0 ? (
+          <Text style={styles.DiningOrdersEmptyVellum}>
+            No dining orders yet.
+          </Text>
         ) : (
-          orders.map((diningOrder, orderIndex) => (
+          diningOrders.map((diningOrder, orderIndex) => (
             <View key={diningOrder.id}>
-              {orderIndex > 0 ? <View style={styles.DiningOrdersSpacerFret} /> : null}
+              {orderIndex > 0 ? (
+                <View style={styles.DiningOrdersSpacerFret} />
+              ) : null}
               <View style={styles.DiningOrdersRowPlinth}>
                 <DiningOrderCard order={diningOrder} />
               </View>

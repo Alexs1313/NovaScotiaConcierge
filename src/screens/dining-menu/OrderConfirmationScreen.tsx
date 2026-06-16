@@ -7,7 +7,9 @@ type OrderConfirmationScreenProps = {
   onDone: () => void;
 };
 
-export function OrderConfirmationScreen({onDone}: OrderConfirmationScreenProps) {
+export function OrderConfirmationScreen({
+  onDone,
+}: OrderConfirmationScreenProps) {
   const insets = useSafeAreaInsets();
 
   return (
@@ -72,6 +74,7 @@ const styles = StyleSheet.create({
     fontSize: 32,
     fontWeight: '700',
   },
+
   OrderConfirmationCorniceFiligree: {
     color: colors.cream,
     fontSize: 22,
@@ -86,6 +89,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     paddingHorizontal: 12,
   },
+
   OrderConfirmationStatusReliquary: {
     width: '100%',
     backgroundColor: colors.panel,

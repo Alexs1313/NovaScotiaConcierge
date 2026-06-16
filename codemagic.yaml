@@ -4,17 +4,17 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: ElizaMerrittAPIKey
+      app_store_connect: ScotiaConciergeAPIKey
     environment:
       xcode: '26.0'
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.sdfkjsad.novascotiaconcierge
+        bundle_identifier: com.sdfryiuwe.scotiaconcierge
       vars:
-        BUNDLE_ID: com.sdfkjsad.novascotiaconcierge
+        BUNDLE_ID: com.sdfryiuwe.scotiaconcierge
         XCODE_WORKSPACE: NovaScotiaConciergeCasino.xcworkspace
         XCODE_SCHEME: NovaScotiaConciergeCasino
-        APP_STORE_APPLE_ID: 6779615622
+        APP_STORE_APPLE_ID: 6780873649
     scripts:
       - name: Install npm dependencies
         script: |

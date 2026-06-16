@@ -2,10 +2,10 @@ import React, {useCallback, useEffect, useState} from 'react';
 import {Pressable, ScrollView, StyleSheet, Text, View} from 'react-native';
 import LinearGradient from 'react-native-linear-gradient';
 
-import {localData} from '../../storage/localData';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {getEventById} from '../../content/events';
-import {colors} from '../../constants/theme';
+import {localData} from '../storage/localData';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {getEventById} from '../content/events';
+import {colors} from '../constants/theme';
 
 type EventDetailScreenProps = {
   eventId: string;
@@ -14,11 +14,12 @@ type EventDetailScreenProps = {
 
 export function EventDetailScreen({eventId, onBack}: EventDetailScreenProps) {
   const event = getEventById(eventId);
-  const [isSaved, setIsSaved] = useState(false);
+
+  const [isSavedEvent, setIsSavedEvent] = useState(false);
 
   const getSavedEvents = useCallback(async () => {
-    const isSavedEvnt = await localData.isEventSaved(eventId);
-    setIsSaved(isSavedEvnt);
+    const isSavedEv = await localData.isEventSaved(eventId);
+    setIsSavedEvent(isSavedEv);
   }, [eventId]);
 
   useEffect(() => {
@@ -39,8 +40,8 @@ export function EventDetailScreen({eventId, onBack}: EventDetailScreenProps) {
   ];
 
   const toggleSaveEvrnt = async () => {
-    const isSavedEvent = await localData.toggleSavedEvent(event.id);
-    setIsSaved(isSavedEvent);
+    const isSavedEv = await localData.toggleSavedEvent(event.id);
+    setIsSavedEvent(isSavedEv);
   };
 
   return (
@@ -55,7 +56,9 @@ export function EventDetailScreen({eventId, onBack}: EventDetailScreenProps) {
               <Text style={styles.EventDetailBadgeEmblem}>
                 {event.tag.toUpperCase()}
               </Text>
-              <Text style={styles.EventDetailCorniceFiligree}>{event.title}</Text>
+              <Text style={styles.EventDetailCorniceFiligree}>
+                {event.title}
+              </Text>
               <Text style={styles.EventDetailMetaVellum}>
                 {event.time} · {event.date}
               </Text>
@@ -68,8 +71,7 @@ export function EventDetailScreen({eventId, onBack}: EventDetailScreenProps) {
                 key={row.label}
                 style={[
                   styles.EventDetailRowPlinth,
-                  index < details.length - 1 &&
-                    styles.EventDetailDividerFret,
+                  index < details.length - 1 && styles.EventDetailDividerFret,
                 ]}>
                 <Text style={styles.EventDetailLabelEmblem}>{row.label}</Text>
                 <Text style={styles.EventDetailValueVellum}>{row.value}</Text>
@@ -91,9 +93,11 @@ export function EventDetailScreen({eventId, onBack}: EventDetailScreenProps) {
             <Text style={styles.EventDetailTipVellum}>{event.usefulNote}</Text>
           </View>
 
-          <Pressable style={styles.EventDetailGildedLatch} onPress={toggleSaveEvrnt}>
+          <Pressable
+            style={styles.EventDetailGildedLatch}
+            onPress={toggleSaveEvrnt}>
             <Text style={styles.EventDetailGildedLatchCaption}>
-              {isSaved ? 'Event Saved' : 'Save Event'}
+              {isSavedEvent ? 'Event Saved' : 'Save Event'}
             </Text>
           </Pressable>
         </View>

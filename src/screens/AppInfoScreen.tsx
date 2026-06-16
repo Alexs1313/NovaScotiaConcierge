@@ -1,9 +1,9 @@
 import React from 'react';
 import {Image, ScrollView, StyleSheet, Text, View} from 'react-native';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {APP_ABOUT_TEXT} from '../../content/assist';
-import {colors} from '../../constants/theme';
-import {images} from '../../content/assets';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {APP_ABOUT_TEXT} from '../content/assist';
+import {colors} from '../constants/theme';
+import {images} from '../content/assets';
 
 type AppInfoScreenProps = {
   onBack: () => void;
@@ -25,9 +25,6 @@ export function AppInfoScreen({onBack}: AppInfoScreenProps) {
             />
             <Text style={styles.AppInfoCorniceFiligree}>
               Nova Scotia Concierge Casino:
-            </Text>
-            <Text style={styles.AppInfoCorniceEmblem}>
-              Casino Nova Scotia Halifax & Sydney
             </Text>
           </View>
           <View style={styles.AppInfoAboutReliquary}>
@@ -52,11 +49,13 @@ const styles = StyleSheet.create({
     padding: 24,
     gap: 20,
   },
+
   AppInfoBrandingEnclave: {
     alignItems: 'center',
     gap: 8,
     paddingVertical: 12,
   },
+
   AppInfoMarkSigil: {
     width: 72,
     height: 72,
@@ -80,12 +79,14 @@ const styles = StyleSheet.create({
     padding: 18,
     gap: 8,
   },
+
   AppInfoAboutFiligree: {
     color: colors.cream,
     fontSize: 15,
     fontWeight: '600',
     fontFamily: 'Georgia',
   },
+
   AppInfoAboutVellum: {
     color: colors.textMuted,
     fontSize: 13,

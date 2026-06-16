@@ -1,10 +1,10 @@
 import React, {useEffect, useState} from 'react';
 import {ScrollView, StyleSheet, Text, View} from 'react-native';
-import {localData} from '../../storage/localData';
-import {BookingRequestCard} from '../../components/service-booking/BookingRequestCard';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import type {BookingRequest} from '../../types';
-import {colors} from '../../constants/theme';
+import {localData} from '../storage/localData';
+import {BookingRequestCard} from '../components/serviceBooking/BookingRequestCard';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import type {BookingRequest} from '../types';
+import {colors} from '../constants/theme';
 
 type MyBookingsScreenProps = {
   onBack: () => void;
@@ -30,7 +30,9 @@ export function MyBookingsScreen({onBack}: MyBookingsScreenProps) {
         ) : (
           bookings.map((booking, bookingIndex) => (
             <View key={booking.id}>
-              {bookingIndex > 0 ? <View style={styles.MyBookingsSpacerFret} /> : null}
+              {bookingIndex > 0 ? (
+                <View style={styles.MyBookingsSpacerFret} />
+              ) : null}
               <View style={styles.MyBookingsRowPlinth}>
                 <BookingRequestCard booking={booking} />
               </View>
@@ -54,9 +56,11 @@ const styles = StyleSheet.create({
   MyBookingsRowPlinth: {
     paddingHorizontal: 24,
   },
+
   MyBookingsSpacerFret: {
     height: 14,
   },
+
   MyBookingsEmptyVellum: {
     color: colors.textMuted,
     fontSize: 14,

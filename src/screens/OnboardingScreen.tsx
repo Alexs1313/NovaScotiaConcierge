@@ -9,11 +9,11 @@ import {
   View,
 } from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {OnboardingButtons} from '../../components/shared/OnboardingButtons';
-import {ProgressDots} from '../../components/shared/ProgressDots';
-import {colors} from '../../constants/theme';
-import {images} from '../../content/assets';
-import {useAdaptive} from '../../hooks/useAdaptive';
+import {OnboardingButtons} from '../components/shared/OnboardingButtons';
+import {ProgressDots} from '../components/shared/ProgressDots';
+import {colors} from '../constants/theme';
+import {images} from '../content/assets';
+import {useAdaptive} from '../hooks/useAdaptive';
 
 type Props = {onComplete: () => void};
 
@@ -72,7 +72,9 @@ export function OnboardingScreen({onComplete}: Props) {
           {activeStepIndex < WELCOME_STEPS.length - 1 ? (
             <View
               style={[styles.onboardingSkipBar, {paddingTop: insets.top + 12}]}>
-              <Pressable style={styles.onboardingSkipButton} onPress={onComplete}>
+              <Pressable
+                style={styles.onboardingSkipButton}
+                onPress={onComplete}>
                 <Text style={styles.onboardingSkipText}>Skip</Text>
               </Pressable>
             </View>
@@ -88,15 +90,23 @@ export function OnboardingScreen({onComplete}: Props) {
             }}
           />
           <View
-            style={[styles.onboardingFooter, {paddingBottom: insets.bottom + 20}]}>
-            <ProgressDots total={WELCOME_STEPS.length} active={activeStepIndex} />
+            style={[
+              styles.onboardingFooter,
+              {paddingBottom: insets.bottom + 20},
+            ]}>
+            <ProgressDots
+              total={WELCOME_STEPS.length}
+              active={activeStepIndex}
+            />
             <Text style={styles.onboardingTitle}>{activeStep.title}</Text>
             <Text style={styles.onboardingSubtitle}>{activeStep.subtitle}</Text>
             <OnboardingButtons
               onNext={handleNextStep}
               onSkip={onComplete}
               nextLabel={
-                activeStepIndex === WELCOME_STEPS.length - 1 ? 'Get Started' : 'Next'
+                activeStepIndex === WELCOME_STEPS.length - 1
+                  ? 'Get Started'
+                  : 'Next'
               }
               showSkip={activeStepIndex < WELCOME_STEPS.length - 1}
             />
@@ -115,6 +125,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'flex-end',
   },
+
   onboardingSkipBar: {
     position: 'absolute',
     top: 0,
@@ -127,6 +138,7 @@ const styles = StyleSheet.create({
   onboardingSkipButton: {
     padding: 4,
   },
+
   onboardingSkipText: {
     color: colors.textMuted,
     fontSize: 13,
@@ -143,6 +155,7 @@ const styles = StyleSheet.create({
     lineHeight: 31,
     paddingTop: 7,
   },
+
   onboardingSubtitle: {
     color: colors.textMuted,
     fontSize: 14,

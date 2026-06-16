@@ -1,9 +1,9 @@
 import React from 'react';
 import {ScrollView, StyleSheet, View} from 'react-native';
-import {FaqAccordion} from '../../components/shared/FaqAccordion';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {FAQ_ITEMS} from '../../content/assist';
-import {colors} from '../../constants/theme';
+import {FaqAccordion} from '../components/shared/FaqAccordion';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {FAQ_ITEMS} from '../content/assist';
+import {colors} from '../constants/theme';
 
 type FaqScreenProps = {
   onBack: () => void;

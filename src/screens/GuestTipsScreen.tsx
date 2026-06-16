@@ -1,8 +1,8 @@
 import React from 'react';
 import {ScrollView, StyleSheet, Text, View} from 'react-native';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {GUEST_TIPS} from '../../content/assist';
-import {colors} from '../../constants/theme';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {GUEST_TIPS} from '../content/assist';
+import {colors} from '../constants/theme';
 
 type GuestTipsScreenProps = {
   onBack: () => void;
@@ -40,6 +40,7 @@ const styles = StyleSheet.create({
     padding: 24,
     gap: 10,
   },
+
   GuestTipsCardReliquary: {
     flexDirection: 'row',
     gap: 12,
@@ -50,6 +51,7 @@ const styles = StyleSheet.create({
     padding: 14,
     alignItems: 'flex-start',
   },
+
   GuestTipsOrdinalSigil: {
     color: colors.gold,
     fontSize: 14,

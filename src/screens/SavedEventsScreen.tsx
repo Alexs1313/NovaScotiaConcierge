@@ -1,10 +1,10 @@
 import React, {useEffect, useState} from 'react';
 import {ScrollView, StyleSheet, Text, View} from 'react-native';
-import {localData} from '../../storage/localData';
-import {SavedEventCard} from '../../components/events/SavedEventCard';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {EVENTS, type ResortEvent} from '../../content/events';
-import {colors} from '../../constants/theme';
+import {localData} from '../storage/localData';
+import {SavedEventCard} from '../components/events/SavedEventCard';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {EVENTS, type ResortEvent} from '../content/events';
+import {colors} from '../constants/theme';
 
 type SavedEventsScreenProps = {
   onBack: () => void;
@@ -26,11 +26,15 @@ export function SavedEventsScreen({onBack}: SavedEventsScreenProps) {
         showsVerticalScrollIndicator={false}>
         <ScreenHeader title="Saved Events" onBack={onBack} />
         {events.length === 0 ? (
-          <Text style={styles.SavedEventsEmptyVellum}>No saved events yet.</Text>
+          <Text style={styles.SavedEventsEmptyVellum}>
+            No saved events yet.
+          </Text>
         ) : (
           events.map((savedEvent, eventIndex) => (
             <View key={savedEvent.id}>
-              {eventIndex > 0 ? <View style={styles.SavedEventsSpacerFret} /> : null}
+              {eventIndex > 0 ? (
+                <View style={styles.SavedEventsSpacerFret} />
+              ) : null}
               <View style={styles.SavedEventsRowPlinth}>
                 <SavedEventCard event={savedEvent} />
               </View>
@@ -57,6 +61,7 @@ const styles = StyleSheet.create({
   SavedEventsSpacerFret: {
     height: 12,
   },
+
   SavedEventsEmptyVellum: {
     color: colors.textMuted,
     fontSize: 14,

@@ -2,27 +2,30 @@ import React, {useCallback, useEffect, useState} from 'react';
 import {StyleSheet, View} from 'react-native';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
 
+// Screens
 import {DiningCartProvider} from '../hooks/useDiningCart';
-import {SplashScreen} from '../screens/launch/SplashScreen';
-import {OnboardingScreen} from '../screens/welcome/OnboardingScreen';
-import {PassScreen} from '../screens/member-pass/PassScreen';
-import {ServicesScreen} from '../screens/service-booking/ServicesScreen';
-import {BookingScreen} from '../screens/service-booking/BookingScreen';
-import {BookingSuccessScreen} from '../screens/service-booking/BookingSuccessScreen';
-import {EventsScreen} from '../screens/events/EventsScreen';
-import {EventDetailScreen} from '../screens/events/EventDetailScreen';
-import {DiningMenuScreen} from '../screens/dining-menu/DiningMenuScreen';
-import {OrderReviewScreen} from '../screens/dining-menu/OrderReviewScreen';
-import {OrderConfirmationScreen} from '../screens/dining-menu/OrderConfirmationScreen';
-import {AssistScreen} from '../screens/visit-help/AssistScreen';
-import {FaqScreen} from '../screens/visit-help/FaqScreen';
-import {SavedEventsScreen} from '../screens/visit-help/SavedEventsScreen';
-import {MyBookingsScreen} from '../screens/visit-help/MyBookingsScreen';
-import {DiningOrdersScreen} from '../screens/visit-help/DiningOrdersScreen';
-import {GuestTipsScreen} from '../screens/visit-help/GuestTipsScreen';
-import {ResortInfoScreen} from '../screens/visit-help/ResortInfoScreen';
-import {AppInfoScreen} from '../screens/visit-help/AppInfoScreen';
+import {SplashScreen} from '../screens/SplashScreen';
+import {OnboardingScreen} from '../screens/OnboardingScreen';
+import {PassScreen} from '../screens/PassScreen';
+import {ServicesScreen} from '../screens/ServicesScreen';
+import {BookingScreen} from '../screens/BookingScreen';
+import {BookingSuccessScreen} from '../screens/BookingSuccessScreen';
+import {EventsScreen} from '../screens/EventsScreen';
+import {EventDetailScreen} from '../screens/EventDetailScreen';
+import {DiningMenuScreen} from '../screens/DiningMenuScreen';
+import {OrderReviewScreen} from '../screens/OrderReviewScreen';
+import {OrderConfirmationScreen} from '../screens/OrderConfirmationScreen';
+import {AssistScreen} from '../screens/AssistScreen';
+import {FaqScreen} from '../screens/FaqScreen';
+import {SavedEventsScreen} from '../screens/SavedEventsScreen';
+import {MyBookingsScreen} from '../screens/MyBookingsScreen';
+import {DiningOrdersScreen} from '../screens/DiningOrdersScreen';
+import {GuestTipsScreen} from '../screens/GuestTipsScreen';
+import {ResortInfoScreen} from '../screens/ResortInfoScreen';
+import {AppInfoScreen} from '../screens/AppInfoScreen';
 import {colors} from '../constants/theme';
+
+// Nav
 import {BottomTabBar} from './BottomTabBar';
 import type {AssistRouteName, MainTabId} from './types';
 

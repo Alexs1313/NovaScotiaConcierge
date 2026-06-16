@@ -1,12 +1,12 @@
 import React, {useState} from 'react';
 import {Pressable, ScrollView, StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {localData} from '../../storage/localData';
-import {FormField} from '../../components/shared/FormField';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {getServiceById} from '../../content/services';
-import type {BookingRequest} from '../../types';
-import {colors} from '../../constants/theme';
+import {localData} from '../storage/localData';
+import {FormField} from '../components/shared/FormField';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {getServiceById} from '../content/services';
+import type {BookingRequest} from '../types';
+import {colors} from '../constants/theme';
 
 type BookingScreenProps = {
   serviceId: string;
@@ -22,9 +22,10 @@ export function BookingScreen({
   const insets = useSafeAreaInsets();
   const service = getServiceById(serviceId);
   const [date, setDate] = useState('');
+
   const [time, setTime] = useState('');
-  const [guests, setGuests] = useState('2');
-  const [room, setRoom] = useState('');
+  const [guestsQuantity, setGuestsQuantity] = useState('2');
+  const [roomNumber, setRoomNumber] = useState('');
   const [notes, setNotes] = useState('');
 
   if (!service) {
@@ -38,9 +39,9 @@ export function BookingScreen({
       serviceTitle: service.title,
       date,
       time,
-      guests,
+      guests: guestsQuantity,
       guestName: '',
-      room,
+      room: roomNumber,
       notes,
       status: 'REQUESTED',
       createdAt: new Date().toISOString(),
@@ -80,15 +81,15 @@ export function BookingScreen({
           />
           <FormField
             label="Number of Guests"
-            value={guests}
-            onChangeText={setGuests}
+            value={guestsQuantity}
+            onChangeText={setGuestsQuantity}
             placeholder="2 guests"
             keyboardType="number-pad"
           />
           <FormField
             label="Room Number"
-            value={room}
-            onChangeText={setRoom}
+            value={roomNumber}
+            onChangeText={setRoomNumber}
             placeholder="e.g. 214"
           />
           <FormField
@@ -99,7 +100,9 @@ export function BookingScreen({
             multiline
           />
           <Pressable style={styles.BookingGildedLatch} onPress={handleConfirm}>
-            <Text style={styles.BookingGildedLatchCaption}>Confirm Booking</Text>
+            <Text style={styles.BookingGildedLatchCaption}>
+              Confirm Booking
+            </Text>
           </Pressable>
         </View>
       </ScrollView>

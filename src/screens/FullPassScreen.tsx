@@ -1,9 +1,10 @@
 import React from 'react';
 import {Image, Pressable, StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {colors} from '../../constants/theme';
-import {images} from '../../content/assets';
-import {useAdaptive} from '../../hooks/useAdaptive';
+import {colors} from '../constants/theme';
+import {images} from '../content/assets';
+
+import {useAdaptive} from '../hooks/useAdaptive';
 
 type Props = {
   code: string;
@@ -14,6 +15,7 @@ export function FullPassScreen({code, onClose}: Props) {
   const insets = useSafeAreaInsets();
   const adaptive = useAdaptive();
   const codeFontSize = Math.min(46, adaptive.fullQrSize * 0.2);
+
   const iconSize = Math.max(48, adaptive.qrSize * 0.32);
 
   return (
@@ -50,6 +52,7 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: colors.expandedBg,
   },
+
   fullPassCloseButton: {
     position: 'absolute',
     right: 20,
@@ -73,6 +76,7 @@ const styles = StyleSheet.create({
     gap: 28,
     paddingHorizontal: 24,
   },
+
   fullPassIcon: {
     width: 60,
     height: 60,
@@ -83,6 +87,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 14,
   },
+
   fullPassLabel: {
     color: colors.textMuted,
     fontSize: 11,
@@ -100,6 +105,7 @@ const styles = StyleSheet.create({
     textShadowOffset: {width: 0, height: 0},
     textShadowRadius: 40,
   },
+
   fullPassHintCard: {
     backgroundColor: colors.panel,
     borderWidth: 1,

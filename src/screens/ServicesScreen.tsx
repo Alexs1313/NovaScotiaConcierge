@@ -1,10 +1,10 @@
 import React from 'react';
 import {ScrollView, StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {ServiceCard} from '../../components/service-booking/ServiceCard';
-import {SERVICES} from '../../content/services';
-import {colors} from '../../constants/theme';
-import {Background} from '../../components/shared/Background';
+import {ServiceCard} from '../components/serviceBooking/ServiceCard';
+import {SERVICES} from '../content/services';
+import {colors} from '../constants/theme';
+import {Background} from '../components/shared/Background';
 
 type ServicesScreenProps = {
   onOpenBooking: (serviceId: string) => void;
@@ -26,7 +26,11 @@ export function ServicesScreen({onOpenBooking}: ServicesScreenProps) {
             </Text>
           </View>
 
-          <View style={[styles.ServicesListTapestry, {paddingBottom: insets.bottom + 16}]}>
+          <View
+            style={[
+              styles.ServicesListTapestry,
+              {paddingBottom: insets.bottom + 16},
+            ]}>
             {SERVICES.map(service => (
               <ServiceCard
                 key={service.id}
@@ -61,6 +65,7 @@ const styles = StyleSheet.create({
     letterSpacing: -0.3,
     lineHeight: 29,
   },
+
   ServicesCorniceEmblem: {
     color: colors.textMuted,
     fontSize: 13,

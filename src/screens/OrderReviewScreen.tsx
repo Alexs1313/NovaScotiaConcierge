@@ -7,12 +7,12 @@ import {
   Text,
   View,
 } from 'react-native';
-import {localData} from '../../storage/localData';
-import {FormField} from '../../components/shared/FormField';
-import {ScreenHeader} from '../../components/shared/ScreenHeader';
-import {useDiningCart} from '../../hooks/useDiningCart';
-import type {DiningOrder} from '../../types';
-import {colors} from '../../constants/theme';
+import {localData} from '../storage/localData';
+import {FormField} from '../components/shared/FormField';
+import {ScreenHeader} from '../components/shared/ScreenHeader';
+import {useDiningCart} from '../hooks/useDiningCart';
+import type {DiningOrder} from '../types';
+import {colors} from '../constants/theme';
 
 type OrderReviewScreenProps = {
   onBack: () => void;
@@ -99,7 +99,9 @@ export function OrderReviewScreen({onBack, onPlaced}: OrderReviewScreenProps) {
           placeholder="Allergies, preferences, or other notes..."
           multiline
         />
-        <Pressable style={styles.OrderReviewGildedLatch} onPress={handlePlaceOrder}>
+        <Pressable
+          style={styles.OrderReviewGildedLatch}
+          onPress={handlePlaceOrder}>
           <Text style={styles.OrderReviewGildedLatchCaption}>
             Place Dining Order
           </Text>
@@ -128,6 +130,7 @@ const styles = StyleSheet.create({
     gap: 0,
     marginBottom: 4,
   },
+
   OrderReviewSelectedEmblem: {
     color: colors.gold,
     fontSize: 13,
@@ -150,6 +153,7 @@ const styles = StyleSheet.create({
     flex: 1,
     gap: 2,
   },
+
   OrderReviewDishFiligree: {
     color: colors.cream,
     fontSize: 13,
@@ -192,6 +196,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginTop: 4,
   },
+
   OrderReviewGildedLatchCaption: {
     color: colors.actionText,
     fontSize: 15,

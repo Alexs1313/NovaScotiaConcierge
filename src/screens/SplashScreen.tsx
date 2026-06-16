@@ -8,13 +8,11 @@ import {
   View,
 } from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {colors} from '../../constants/theme';
-import {images} from '../../content/assets';
-import {localData} from '../../storage/localData';
+import {colors} from '../constants/theme';
+import {images} from '../content/assets';
+import {localData} from '../storage/localData';
 
 type Props = {onComplete: () => void};
-
-const DURATION_MS = 5002;
 
 export function SplashScreen({onComplete}: Props) {
   const insets = useSafeAreaInsets();
@@ -24,7 +22,7 @@ export function SplashScreen({onComplete}: Props) {
     localData.ensurePassCode();
     const anim = Animated.timing(progress, {
       toValue: 1,
-      duration: DURATION_MS,
+      duration: 5000,
       useNativeDriver: false,
     });
     anim.start(({finished}) => {
@@ -52,7 +50,7 @@ export function SplashScreen({onComplete}: Props) {
             style={styles.splashLogo}
             resizeMode="contain"
           />
-          <Text style={styles.splashTitle}>Nova Scotia Casino:</Text>
+          <Text style={styles.splashTitle}>Nova Scotia Casino</Text>
         </View>
 
         <View
@@ -76,6 +74,7 @@ const styles = StyleSheet.create({
   splashScrollContent: {
     flex: 1,
   },
+
   splashBranding: {
     flex: 1,
     alignItems: 'center',
@@ -101,6 +100,7 @@ const styles = StyleSheet.create({
     gap: 12,
     paddingHorizontal: 40,
   },
+
   splashProgressTrack: {
     width: '34%',
     height: 3,

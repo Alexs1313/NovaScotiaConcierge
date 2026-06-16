@@ -1,11 +1,11 @@
 import React, {useMemo, useState} from 'react';
 import {StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {Background} from '../../components/shared/Background';
-import {EventCard} from '../../components/events/EventCard';
-import {WeekDayPicker} from '../../components/shared/WeekDayPicker';
-import {EVENTS, getEventsForDay} from '../../content/events';
-import {colors} from '../../constants/theme';
+import {Background} from '../components/shared/Background';
+import {EventCard} from '../components/events/EventCard';
+import {WeekDayPicker} from '../components/shared/WeekDayPicker';
+import {EVENTS, getEventsForDay} from '../content/events';
+import {colors} from '../constants/theme';
 
 type EventsScreenProps = {
   onOpenEvent: (eventId: string) => void;
@@ -13,6 +13,7 @@ type EventsScreenProps = {
 
 export function EventsScreen({onOpenEvent}: EventsScreenProps) {
   const insets = useSafeAreaInsets();
+
   const [selectedDay, setSelectedDay] = useState(5);
 
   const daysWithEvents = useMemo(
@@ -88,6 +89,7 @@ const styles = StyleSheet.create({
     marginTop: 4,
     marginBottom: 10,
   },
+
   EventsListTapestry: {
     paddingHorizontal: 20,
     paddingBottom: 24,
